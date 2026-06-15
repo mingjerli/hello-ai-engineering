@@ -23,7 +23,7 @@ node hello.js
 
 ## Personal flare
 
-Instead of a plain "Hello, World!", each script detects the current time, greets you with "Good morning/afternoon/evening", and then introduces me with a short note about where I live and the work I do, so the greeting feels personal rather than generic.
+Instead of a plain "Hello, World!", each script detects the current time, greets you with "Good morning/afternoon/evening", and then introduces me with a short note about where I live and the work I do, and links to my personal website ([mingjerlee.com](https://www.mingjerlee.com/)), so the greeting feels personal rather than generic.
 
 ## Running on GitHub Codespaces
 
